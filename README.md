@@ -20,9 +20,8 @@ python main.py --dataset aminer    # dblp / acm / imdb / yelp / aminer
 
 The source code, scripts, and configurations of the rerun methods are in `baselines/`:
 
-bash baselines/<method>/run.sh <dataset>
-
 For results taken from the original papers, please refer to the official implementations.
+
 
 Citation
 
