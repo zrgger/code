@@ -6,7 +6,7 @@ Requirements
 
 pip install -r requirements.txt
 
-Tested with Python TODO, PyTorch TODO, CUDA TODO on an NVIDIA RTX 4090.
+Tested on an NVIDIA RTX 4090.
 
 Datasets
 
